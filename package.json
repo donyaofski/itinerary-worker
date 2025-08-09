@@ -1,0 +1,12 @@
+{
+    "name": "stak-itinerary-worker",
+    "version": "1.0.0",
+    "scripts": {
+      "start": "wrangler dev",
+      "publish": "wrangler publish"
+    },
+    "devDependencies": {
+      "wrangler": "^3.0.0"
+    }
+  }
+  

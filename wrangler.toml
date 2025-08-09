@@ -1,0 +1,11 @@
+name = "stak-itinerary-worker"
+main = "worker.js"
+compatibility_date = "2025-08-08"
+
+# Add environment secrets in wrangler:
+# wrangler secret put OPENAI_API_KEY
+# wrangler secret put FIREBASE_SERVICE_ACCOUNT_JSON  (paste entire JSON)
+# wrangler secret put PROJECT_ID
+
+[vars]
+# Optionally map vars -> used if you don't use secrets, but secrets recommended.
